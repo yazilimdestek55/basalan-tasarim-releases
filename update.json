@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.3.0",
-  "package": "basalan-tasarim-11.3.0.zip",
-  "size": 102725,
-  "sha256": "43e29b5d8320958cc2533e4dd6b4cac90bfd5e937b342c71102e0ccf4fa13bfd",
+  "version": "11.4.0",
+  "package": "basalan-tasarim-11.4.0.zip",
+  "size": 116283,
+  "sha256": "6c8e9257c8ffecf954b94229c486dbc81739d8b29efb250d1f2ce62d963bc018",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Global Style & Widget Engine Pro: site renkleri, tipografi ve bağlantılı stil, 17 cihaz ayarı, 48 ikon, stil kopyalama, genişletilebilir widget kaydı."
+  "changelog": "Theme & Menu Builder Pro: Menü Pro, Mega Menü, Mobil Menü, Dikey Menü, popup; yedi hazır tema tasarımı, koşullar, öncelik, yapışkan üstbilgi ve menü yönetimi."
 }
