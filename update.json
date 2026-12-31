@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.5.0",
-  "package": "basalan-tasarim-11.5.0.zip",
-  "size": 136266,
-  "sha256": "c9abcd796c8859553c1075e1b96d35a02e7f4488c9abe74fbd0a4b52cfaa225b",
+  "version": "11.6.0",
+  "package": "basalan-tasarim-11.6.0.zip",
+  "size": 158704,
+  "sha256": "c2476da896651ff66a577ca6703c2febf896c273e347a23d108fbdfe5e7dbd86",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Dynamic Content & Query Engine Pro: 8 dinamik bileşen, sorgu profilleri, özel alan tanımları ve değerleri, taksonomi/alan filtreleri, sayfalama ve gerçek içerik önizlemesi."
+  "changelog": "WooCommerce Builder Pro: 28 bileşen, 7 hazır şablon, ürün kartı ve varyasyon, mağaza filtreleri, yerel sepet/ödeme/hesabım tasarımları."
 }
