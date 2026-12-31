@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.7.0",
-  "package": "basalan-tasarim-11.7.0.zip",
-  "size": 171698,
-  "sha256": "5e14a3f709a729da6885fdd6d9fe12c452533f78148239f6e0483ee3e72427a2",
+  "version": "11.8.0",
+  "package": "basalan-tasarim-11.8.0.zip",
+  "size": 182095,
+  "sha256": "68992e71c7037465ddf1b524c529e0f2027a0c9de6f0dd61b3d5b8fa64534966",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Global Components & Performance Pro: bağlantılı global bileşenler, katman yönetimi, kapsamlı özel CSS, lazy loading, koşullu modül CSS/JS ve tasarım revizyonları."
+  "changelog": "Popup, Interaction & Animation Pro: 5 tetikleyici, 5 popup düzeni, 6 hazır popup, cihaz kuralları, animasyon, yapışkanlık ve kaydırma efektleri."
 }
