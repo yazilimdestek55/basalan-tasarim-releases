@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.4.0",
-  "package": "basalan-tasarim-11.4.0.zip",
-  "size": 116283,
-  "sha256": "6c8e9257c8ffecf954b94229c486dbc81739d8b29efb250d1f2ce62d963bc018",
+  "version": "11.5.0",
+  "package": "basalan-tasarim-11.5.0.zip",
+  "size": 136266,
+  "sha256": "c9abcd796c8859553c1075e1b96d35a02e7f4488c9abe74fbd0a4b52cfaa225b",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Theme & Menu Builder Pro: Menü Pro, Mega Menü, Mobil Menü, Dikey Menü, popup; yedi hazır tema tasarımı, koşullar, öncelik, yapışkan üstbilgi ve menü yönetimi."
+  "changelog": "Dynamic Content & Query Engine Pro: 8 dinamik bileşen, sorgu profilleri, özel alan tanımları ve değerleri, taksonomi/alan filtreleri, sayfalama ve gerçek içerik önizlemesi."
 }
