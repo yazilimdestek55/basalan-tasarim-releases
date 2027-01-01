@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.7.0",
-  "package": "basalan-tasarim-12.7.0.zip",
-  "size": 325509,
-  "sha256": "e505cc84b308a7ed48038c08ab8072a59bb509ef033c7f2000a04a106a171cc5",
+  "version": "12.10.0",
+  "package": "basalan-tasarim-12.10.0.zip",
+  "size": 353608,
+  "sha256": "4d279155cf96b6edf4ba792042652f26712c16e90068a4cec749d18fd0ac449f",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Professional Marketing & Automation Pro: zamanlı kampanyalar, sanal kuponlar, marka/kategori ve miktar/paket kuralları, izinli sepet hatırlatma, puan görünümü, hediye kuponu, WhatsApp, geri sayım ve satış özeti."
+  "changelog": "Integration API: yönetici REST durum ve tasarım listesi, geliştirici kancaları, entegrasyon ekranı ve GitHub yayın adresi."
 }
