@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.3.0",
-  "package": "basalan-tasarim-12.3.0.zip",
-  "size": 256399,
-  "sha256": "989a1635bfad6ad21757608c5e8cca5516e59508d5a09958a10637e7f44e0f33",
+  "version": "12.4.0",
+  "package": "basalan-tasarim-12.4.0.zip",
+  "size": 278944,
+  "sha256": "b427a575e8ed7be46bdf7d4b2ece48b1ad6c51fc7bff9e0c2f76240caa8bcf39",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Advanced Navigation & Header Builder Pro: görsel mega menü, ayrı masaüstü/mobil tasarımlar, mobil panel, logo, arama, mini sepet, hesap, şeffaf/küçülen header ve yeni şablonlar."
+  "changelog": "WooCommerce Advanced Shopping Experience Pro: AJAX katalog, hızlı önizleme, favori, karşılaştırma, varyasyon, ürün kartı, carousel, mini sepet, mobil menü, marka/kategori ve sepet/ödeme şablonları."
 }
