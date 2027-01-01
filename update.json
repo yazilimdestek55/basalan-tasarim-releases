@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.10.0",
-  "package": "basalan-tasarim-12.10.0.zip",
-  "size": 353608,
-  "sha256": "4d279155cf96b6edf4ba792042652f26712c16e90068a4cec749d18fd0ac449f",
+  "version": "13.0.0",
+  "package": "basalan-tasarim-13.0.0.zip",
+  "size": 363322,
+  "sha256": "5d3f47325ded7fb9692e1abd269be8e0b3bdd8160e809a5f34686d027990f488",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Integration API: yönetici REST durum ve tasarım listesi, geliştirici kancaları, entegrasyon ekranı ve GitHub yayın adresi."
+  "changelog": "Professional Website Builder Pro: 8 sektör kiti, 40 düzenlenebilir sayfa planı, güvenli taslak oluşturma, pasif üst ve altbilgi, proje yönetimi ve yayın hazırlık kontrolü."
 }
