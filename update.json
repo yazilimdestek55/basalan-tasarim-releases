@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "15.4.1",
-  "package": "basalan-tasarim-15.4.1.zip",
-  "sha256": "f6708c342c56bafefe48385462061f0f0f53ea83ec6249f1da334b3297e9fbdc",
-  "size": 599199,
+  "version": "15.5.0",
+  "package": "basalan-tasarim-15.5.0.zip",
+  "sha256": "6c731a373da745cbf3ae56634e81689deafabb7a26d42a15fda5cd9f67a25fdb",
+  "size": 609366,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "15.4.1 – WooCommerce Product Studio: 23 hazır tasarım, yerel renk/hafıza seçimi, canlı AJAX filtreleme, SKU arama, teknik özellik/taksit satırları, mobil alışveriş ve WP menü logo arka planı düzeltmesi."
+  "changelog": "15.5.0 – Professional Form & Automation Studio Pro: 32 hazır form, koşullu alan ve adımlar, boyutlandırma, puan ve yazılı beyan, sunucu hesaplaması, CRM ve ürün bağlantısı, filtreli CSV, form alanı koşullu otomasyon."
 }
