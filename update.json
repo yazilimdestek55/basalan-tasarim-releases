@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.7.0",
-  "package": "basalan-tasarim-13.7.0.zip",
-  "size": 488649,
-  "sha256": "4c69fe9ace73258bc76a1926c047df82e7c2fcd07e55ed1581bebd3f5369dc6b",
+  "version": "13.8.0",
+  "package": "basalan-tasarim-13.8.0.zip",
+  "size": 506318,
+  "sha256": "f50fc7f6e8f3f8cd13f8f1dd84400d2a657307db83ab7cddeea0ce69ad6d7acd",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "13.7.0 – Professional Multilingual & Localization Pro: 12 dil, çeviri grupları, görsel taslak, dil değiştirici, menü ve tema eşleştirme, RTL, hreflang, ücretsiz yerel sözlük, WPML/Polylang uyumluluk modu."
+  "changelog": "13.8.0 – Professional Site Migration & Staging Pro: doğrulamalı tasarım/modül paketleri, seçici geri yükleme ve geri alma, çapraz site kopyalama, staging koruması, güncelleme denetimi ve doğrulanmış eski sürüm indirme."
 }
