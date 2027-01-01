@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.1.0",
-  "package": "basalan-tasarim-13.1.0.zip",
-  "size": 377623,
-  "sha256": "94cf5bfb0b4008e7b6bce57e13d8afc87873fad7b4a667566cd5d41b55d6560c",
+  "version": "13.2.0",
+  "package": "basalan-tasarim-13.2.0.zip",
+  "size": 392481,
+  "sha256": "09c67ca408fee9e1d6ff2357f52b11e06414264e0072eeae2efceb3c875162cd",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "AI Design Assistant Pro: OpenAI Responses API, sektör, sayfa/yazı, içerik, renk, font ve bileşen önerileri, onaylı taslak üretimi, şifreli API ayarları."
+  "changelog": "SEO & Accessibility Pro: sayfa/yazı SEO ayarları, yerel ve AI önerileri, arama/sosyal önizleme, Open Graph, JSON-LD, alt metin, başlık ve statik kontrast analizi, SEO eklentisi uyumluluk modu."
 }
