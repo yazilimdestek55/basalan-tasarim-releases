@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "15.3.0",
-  "package": "basalan-tasarim-15.3.0.zip",
-  "sha256": "dcc3dba21d90fd14725e102af843dbf80764648257b40e01384f35e53b09ca75",
-  "size": 579339,
+  "version": "15.4.0",
+  "package": "basalan-tasarim-15.4.0.zip",
+  "sha256": "23f473a4d54dfb0bc745d701b444da07965b79c3e186fad67b3ab667426ebba8",
+  "size": 589980,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "15.3.0 – Professional Theme & Design System Pro: 12 tema şablonu, 5 global palet, gelişmiş Mega Menü ve mobil navigasyon, kategori koşulları, sektör kitleri, şematik önizleme ve onaylı şablon yayını."
+  "changelog": "15.4.0 – Professional WooCommerce & Product Studio Pro: 17 hazır özgün sayfa/tema tasarımı, pasif mağaza ve kategori koşulları, yerel sepet/ödeme, varyasyon kart özeti ve 8 yönlü responsive görsel boyutlandırma."
 }
