@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.0.0",
-  "package": "basalan-tasarim-13.0.0.zip",
-  "size": 363322,
-  "sha256": "5d3f47325ded7fb9692e1abd269be8e0b3bdd8160e809a5f34686d027990f488",
+  "version": "13.1.0",
+  "package": "basalan-tasarim-13.1.0.zip",
+  "size": 377623,
+  "sha256": "94cf5bfb0b4008e7b6bce57e13d8afc87873fad7b4a667566cd5d41b55d6560c",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Professional Website Builder Pro: 8 sektör kiti, 40 düzenlenebilir sayfa planı, güvenli taslak oluşturma, pasif üst ve altbilgi, proje yönetimi ve yayın hazırlık kontrolü."
+  "changelog": "AI Design Assistant Pro: OpenAI Responses API, sektör, sayfa/yazı, içerik, renk, font ve bileşen önerileri, onaylı taslak üretimi, şifreli API ayarları."
 }
