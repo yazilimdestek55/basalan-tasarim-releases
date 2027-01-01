@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.6.0",
-  "package": "basalan-tasarim-13.6.0.zip",
-  "size": 473669,
-  "sha256": "eb3d2dc387703d0ea742156bad31cc6f0e7b1249846a0ed8403f9910fc952dbf",
+  "version": "13.7.0",
+  "package": "basalan-tasarim-13.7.0.zip",
+  "size": 488649,
+  "sha256": "4c69fe9ace73258bc76a1926c047df82e7c2fcd07e55ed1581bebd3f5369dc6b",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "13.6.0 – Advanced User, Membership & Role Builder Pro: görsel hesap bileşenleri, e-posta aktivasyonu, üyelik, güvenli roller, erişim kuralları, WooCommerce indirimleri, işlem geçmişi ve otomasyon."
+  "changelog": "13.7.0 – Professional Multilingual & Localization Pro: 12 dil, çeviri grupları, görsel taslak, dil değiştirici, menü ve tema eşleştirme, RTL, hreflang, ücretsiz yerel sözlük, WPML/Polylang uyumluluk modu."
 }
