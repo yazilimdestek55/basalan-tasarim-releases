@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.3.0",
-  "package": "basalan-tasarim-13.3.0.zip",
-  "size": 415498,
-  "sha256": "b42b1cb071e0b3b7c1f05dd9d927486296394be81e18f81cceb356c24a26bc86",
+  "version": "13.4.0",
+  "package": "basalan-tasarim-13.4.0.zip",
+  "size": 435484,
+  "sha256": "c5bac494cd08af256312cd81c00d9651375cf2fe10915a7cdbfee43adc488bd2",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "13.3.0 – Enterprise Performance & Security Pro: performans seçenekleri, sağlık merkezi, medya ve veritabanı denetimi, AJAX/REST kanca kontrolü, dosya bütünlüğü, işlem/hata günlükleri, sınırlı güvenli mod ve ayar yedekleri."
+  "changelog": "13.4.0 – Advanced Media & Digital Asset Manager Pro: medya klasörleri, güvenli görsel kopyaları, kırpma, WebP/AVIF, metin filigranı, medya denetimi, ürün galeri geri dönüş noktası, ücretsiz dahili tasarım/SEO/alt metin önerileri ve isteğe bağlı yerel Ollama."
 }
