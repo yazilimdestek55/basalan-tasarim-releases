@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "14.0.0",
-  "package": "basalan-tasarim-14.0.0.zip",
-  "size": 507328,
-  "sha256": "01c22b459fdecf2d0ba4612679d3affbc77fa3693a6a1b96c5060d8645d04211",
+  "version": "15.0.0",
+  "package": "basalan-tasarim-15.0.0.zip",
+  "sha256": "32c6090801569132d723f30421ac43280ae2e6b36ffb579fde76fe66c2747e5d",
+  "size": 526437,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "14.0.0 – Enterprise Platform: editör modernizasyonu, yerel kurtarma, modül sağlık merkezi ve uyumluluk kontrolleri. Staging testi gerekli."
+  "changelog": "15.0.0 test adayı: CRM, analiz, randevu, iş verisi dışa aktarımı, Studio 2.0 araçları. Canlı yayın öncesi PHP ve WordPress testleri gereklidir."
 }
