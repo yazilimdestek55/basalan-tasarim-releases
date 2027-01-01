@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.9.0",
-  "package": "basalan-tasarim-13.9.0.zip",
-  "size": 526483,
-  "sha256": "3a68fcdf8ce83c056c60c4226c13a6ffd3504b5e4a9d8351313efaa6f85526c5",
+  "version": "14.0.0",
+  "package": "basalan-tasarim-14.0.0.zip",
+  "size": 507328,
+  "sha256": "01c22b459fdecf2d0ba4612679d3affbc77fa3693a6a1b96c5060d8645d04211",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "13.9.0 – Professional Multi-Site & Client Management Pro: yetkili site bağlantıları, durum takibi, müşteri kayıtları, White Label, merkezi şablon/global tasarım kütüphanesi, yerel onaylı bakım ve güncelleme denetimi."
+  "changelog": "14.0.0 – Enterprise Platform: editör modernizasyonu, yerel kurtarma, modül sağlık merkezi ve uyumluluk kontrolleri. Staging testi gerekli."
 }
