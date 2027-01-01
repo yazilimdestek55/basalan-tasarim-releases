@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.0.0",
-  "package": "basalan-tasarim-12.0.0.zip",
-  "size": 211308,
-  "sha256": "3a914f5cf2993526f2269a24be740ea4466a53683e2d571c705915f2a329c74e",
+  "version": "12.1.0",
+  "package": "basalan-tasarim-12.1.0.zip",
+  "size": 220955,
+  "sha256": "281b485cbe924974f010c9613228d3c8143183c6353cb228955007a2c99a0a94",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Professional Design Studio Pro: responsive Flexbox/Grid, katman kilidi ve görünürlük, sağ tık, bileşen aktarımı, tasarım geçmişi, JSON kitler, site yönetimi ve uyumluluk denetimi."
+  "changelog": "Advanced Visual Editor & Container Engine Pro: görsel boyutlandırma, sütun oranları, çoklu seçim, kapsayıcı yönetimi, stil aktarımı, cihaz sınırları ve hizalama kılavuzları."
 }
