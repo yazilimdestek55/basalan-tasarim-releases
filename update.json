@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.2.0",
-  "package": "basalan-tasarim-13.2.0.zip",
-  "size": 392481,
-  "sha256": "09c67ca408fee9e1d6ff2357f52b11e06414264e0072eeae2efceb3c875162cd",
+  "version": "13.3.0",
+  "package": "basalan-tasarim-13.3.0.zip",
+  "size": 415498,
+  "sha256": "b42b1cb071e0b3b7c1f05dd9d927486296394be81e18f81cceb356c24a26bc86",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "SEO & Accessibility Pro: sayfa/yazı SEO ayarları, yerel ve AI önerileri, arama/sosyal önizleme, Open Graph, JSON-LD, alt metin, başlık ve statik kontrast analizi, SEO eklentisi uyumluluk modu."
+  "changelog": "13.3.0 – Enterprise Performance & Security Pro: performans seçenekleri, sağlık merkezi, medya ve veritabanı denetimi, AJAX/REST kanca kontrolü, dosya bütünlüğü, işlem/hata günlükleri, sınırlı güvenli mod ve ayar yedekleri."
 }
