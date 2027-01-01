@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "13.4.0",
-  "package": "basalan-tasarim-13.4.0.zip",
-  "size": 435484,
-  "sha256": "c5bac494cd08af256312cd81c00d9651375cf2fe10915a7cdbfee43adc488bd2",
+  "version": "13.5.0",
+  "package": "basalan-tasarim-13.5.0.zip",
+  "size": 455560,
+  "sha256": "34b62636e8d55ac018c604823e35d7d356826d745e5847cb1d4e3bbdd0cb87e8",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "13.4.0 – Advanced Media & Digital Asset Manager Pro: medya klasörleri, güvenli görsel kopyaları, kırpma, WebP/AVIF, metin filigranı, medya denetimi, ürün galeri geri dönüş noktası, ücretsiz dahili tasarım/SEO/alt metin önerileri ve isteğe bağlı yerel Ollama."
+  "changelog": "13.5.0 – Professional Workflow & Automation Pro: görsel sıralı akışlar, form/sipariş/stok/zaman tetikleyicileri, koşullar, e-posta, imzalı webhook, zamanlanmış yayın ve kampanya kontrolü, geçmiş ve yeniden deneme."
 }
