@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "15.0.0",
-  "package": "basalan-tasarim-15.0.0.zip",
-  "sha256": "32c6090801569132d723f30421ac43280ae2e6b36ffb579fde76fe66c2747e5d",
-  "size": 526437,
+  "version": "15.0.1",
+  "package": "basalan-tasarim-15.0.1.zip",
+  "sha256": "10417700dce8e06d57335aadcde74f77dd2b1dcc308aa7534fe3e0e1e2f824a3",
+  "size": 536943,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "15.0.0 test adayı: CRM, analiz, randevu, iş verisi dışa aktarımı, Studio 2.0 araçları. Canlı yayın öncesi PHP ve WordPress testleri gereklidir."
+  "changelog": "15.0.1 – Kayıt durumu düzeltmesi, yeni logo ve sade yönetim merkezleri, CRM arşiv, rezervasyon kontrolü, performans ve güvenlik iyileştirmeleri."
 }
