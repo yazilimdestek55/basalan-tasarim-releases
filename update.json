@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.1.0",
-  "package": "basalan-tasarim-12.1.0.zip",
-  "size": 220955,
-  "sha256": "281b485cbe924974f010c9613228d3c8143183c6353cb228955007a2c99a0a94",
+  "version": "12.2.0",
+  "package": "basalan-tasarim-12.2.0.zip",
+  "size": 234797,
+  "sha256": "52f7ff058bb4e0203218090a5dd5626e59be4231bd15cf92369beffe66a60bce",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Advanced Visual Editor & Container Engine Pro: görsel boyutlandırma, sütun oranları, çoklu seçim, kapsayıcı yönetimi, stil aktarımı, cihaz sınırları ve hizalama kılavuzları."
+  "changelog": "Professional Style & Design Control Engine Pro: İçerik, Stil, Gelişmiş sekmeleri; dört yönlü boşluklar, arka plan katmanları, normal/hover/aktif stil, filtreler, transform, konum, global sınıflar, presetler ve özel CSS."
 }
