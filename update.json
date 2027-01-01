@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "15.0.1",
-  "package": "basalan-tasarim-15.0.1.zip",
-  "sha256": "10417700dce8e06d57335aadcde74f77dd2b1dcc308aa7534fe3e0e1e2f824a3",
-  "size": 536943,
+  "version": "15.1.0",
+  "package": "basalan-tasarim-15.1.0.zip",
+  "sha256": "f3dbf193697ff850e274649d5b4b6bfeee729fd24654302f03ef0ac36434698d",
+  "size": 552597,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "15.0.1 – Kayıt durumu düzeltmesi, yeni logo ve sade yönetim merkezleri, CRM arşiv, rezervasyon kontrolü, performans ve güvenlik iyileştirmeleri."
+  "changelog": "15.1.0 – Professional Business Experience Pro: müşteri teklifleri ve portal, görev takibi, haftalık randevu takvimi, isteğe bağlı hatırlatmalar, iş bildirim merkezi, rapor grafiği ve editör kategori iyileştirmeleri."
 }
