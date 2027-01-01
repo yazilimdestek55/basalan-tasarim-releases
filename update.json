@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.8.0",
-  "package": "basalan-tasarim-11.8.0.zip",
-  "size": 182095,
-  "sha256": "68992e71c7037465ddf1b524c529e0f2027a0c9de6f0dd61b3d5b8fa64534966",
+  "version": "11.9.0",
+  "package": "basalan-tasarim-11.9.0.zip",
+  "size": 196864,
+  "sha256": "a149ecb0f9ca1892376fff1318e474bb7ee0a9ec8f55d46afc80ef9033c2d0ed",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Popup, Interaction & Animation Pro: 5 tetikleyici, 5 popup düzeni, 6 hazır popup, cihaz kuralları, animasyon, yapışkanlık ve kaydırma efektleri."
+  "changelog": "Advanced Widget & Extension Library Pro: 14 yeni bileşen, medya destekli öğe yönetimi, takvim, arama, dinamik kartlar ve bileşen kütüphanesi yöneticisi."
 }
