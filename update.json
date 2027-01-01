@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "11.9.0",
-  "package": "basalan-tasarim-11.9.0.zip",
-  "size": 196864,
-  "sha256": "a149ecb0f9ca1892376fff1318e474bb7ee0a9ec8f55d46afc80ef9033c2d0ed",
+  "version": "12.0.0",
+  "package": "basalan-tasarim-12.0.0.zip",
+  "size": 211308,
+  "sha256": "3a914f5cf2993526f2269a24be740ea4466a53683e2d571c705915f2a329c74e",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "Advanced Widget & Extension Library Pro: 14 yeni bileşen, medya destekli öğe yönetimi, takvim, arama, dinamik kartlar ve bileşen kütüphanesi yöneticisi."
+  "changelog": "Professional Design Studio Pro: responsive Flexbox/Grid, katman kilidi ve görünürlük, sağ tık, bileşen aktarımı, tasarım geçmişi, JSON kitler, site yönetimi ve uyumluluk denetimi."
 }
