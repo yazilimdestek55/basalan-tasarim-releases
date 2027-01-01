@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "12.4.0",
-  "package": "basalan-tasarim-12.4.0.zip",
-  "size": 278944,
-  "sha256": "b427a575e8ed7be46bdf7d4b2ece48b1ad6c51fc7bff9e0c2f76240caa8bcf39",
+  "version": "12.5.0",
+  "package": "basalan-tasarim-12.5.0.zip",
+  "size": 293294,
+  "sha256": "f0146caf799d2c0bf365178f2a2b605ba7448e83d55e4ab97a0f963705674415",
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "WooCommerce Advanced Shopping Experience Pro: AJAX katalog, hızlı önizleme, favori, karşılaştırma, varyasyon, ürün kartı, carousel, mini sepet, mobil menü, marka/kategori ve sepet/ödeme şablonları."
+  "changelog": "WooCommerce Customer & Conversion Pro: hesap tasarımı, senkron favoriler, kupon oluşturma, ürün önerileri, sepet takibi, kargo hedefi, bildirimler, yapışkan satın alma, siparişler ve satış özeti."
 }
