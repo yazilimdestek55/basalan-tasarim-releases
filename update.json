@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "15.5.0",
-  "package": "basalan-tasarim-15.5.0.zip",
-  "sha256": "6c731a373da745cbf3ae56634e81689deafabb7a26d42a15fda5cd9f67a25fdb",
-  "size": 609366,
+  "version": "16.0.0",
+  "package": "basalan-tasarim-16.0.0.zip",
+  "sha256": "0cf60427c1da038cb0a536f11275cdf8689ff6cf7f62f3690c303533e211c83a",
+  "size": 621846,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "15.5.0 – Professional Form & Automation Studio Pro: 32 hazır form, koşullu alan ve adımlar, boyutlandırma, puan ve yazılı beyan, sunucu hesaplaması, CRM ve ürün bağlantısı, filtreli CSV, form alanı koşullu otomasyon."
+  "changelog": "16.0.0 Enterprise test – 10 işletme bileşeni, akıllı hizalama, performans ve güvenlik göstergeleri, WP-CLI yedekleme ve onaylı geri yükleme/otomatik geri alma. Gerçek WordPress ve MySQL uçtan uca testleri bekliyor; önce test ortamında deneyin."
 }
