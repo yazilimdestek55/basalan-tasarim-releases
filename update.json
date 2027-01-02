@@ -1,10 +1,10 @@
 {
   "slug": "basalan-tasarim",
-  "version": "16.0.0",
-  "package": "basalan-tasarim-16.0.0.zip",
-  "sha256": "0cf60427c1da038cb0a536f11275cdf8689ff6cf7f62f3690c303533e211c83a",
-  "size": 621846,
+  "version": "17.2.1",
+  "package": "basalan-tasarim-17.2.1.zip",
+  "sha256": "c0ae8e5f5f768fe065f45d2159f6a3144e85d013b8a5bfe27c99273d6b3e683d",
+  "size": 657289,
   "requires": "6.0",
   "requires_php": "7.4",
-  "changelog": "16.0.0 Enterprise test – 10 işletme bileşeni, akıllı hizalama, performans ve güvenlik göstergeleri, WP-CLI yedekleme ve onaylı geri yükleme/otomatik geri alma. Gerçek WordPress ve MySQL uçtan uca testleri bekliyor; önce test ortamında deneyin."
+  "changelog": "17.2.1 Final Production Fix: responsive tuval ölçümü, sayısal yönetim isteği süre ölçümü, güvenlik yapılandırma bildirimi. Mevcut tasarımlar ve kayıtlar korunur. Ödeme, kurtarma ve kapsamlı yük testleri ayrı test ortamında yapılmalıdır."
 }
